@@ -112,6 +112,6 @@ My goal is to build practical AI solutions that can be used by real businesses, 
 
 **GitHub:** https://github.com/shashank-yk
 
-**LinkedIn:** Coming Soon
+**LinkedIn:** www.linkedin.com/in/shashank-yk
 
-**Portfolio:** Coming Soon
+**Portfolio:** Portfolio: https://shashank-yk.github.io/Portfolio-website/
